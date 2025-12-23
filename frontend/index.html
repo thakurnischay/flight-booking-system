@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Flight Booking System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>✈️ Flight Booking System</h1>
+
+  <section>
+    <h2>Available Flights</h2>
+    <div id="flights"></div>
+  </section>
+
+  <section>
+    <h2>Book Flight</h2>
+    <input type="text" id="passengerName" placeholder="Passenger Name" />
+    <input type="text" id="flightId" placeholder="Flight ID (e.g. AI101)" />
+    <button onclick="bookFlight()">Book</button>
+
+    <p id="result"></p>
+  </section>
+
+  <section>
+    <h2>Booking History</h2>
+    <button onclick="loadBookings()">Refresh History</button>
+    <div id="bookings"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
